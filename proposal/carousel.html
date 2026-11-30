@@ -47,7 +47,8 @@ body{background:var(--cream);color:var(--ink);font:400 16px/1.6 "Readex Pro",Tah
 .ctrl{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:6px}
 .ctrl > button{width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);background:transparent;font-size:1.3rem;cursor:pointer;transition:.2s}
 .ctrl > button:hover{background:var(--ink);color:var(--yellow)}
-.dots{display:flex;gap:6px;align-items:center}
+.prog{width:min(360px,60vw);height:6px;border-radius:6px;background:#d9ccbc;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--orange);border-radius:6px;transition:width .45s}
 .dots button{width:9px;height:9px;border-radius:9px;border:0;background:#cdbfae;padding:0;cursor:pointer;transition:width .3s,background .3s}
 .dots button.on{width:30px;background:var(--orange)}
 .count{text-align:center;color:var(--muted);font-weight:600;font-size:.88rem;margin-top:10px}
@@ -79,79 +80,95 @@ body{background:var(--cream);color:var(--ink);font:400 16px/1.6 "Readex Pro",Tah
     <div class="flow" id="flow" tabindex="0" aria-roledescription="carousel"></div>
     <div class="ctrl">
       <button id="prev" aria-label="السابق">→</button>
-      <div class="dots" id="dots"></div>
+      <div class="prog" aria-hidden="true"><i id="prog"></i></div>
       <button id="next" aria-label="التالي">←</button>
     </div>
     <div class="count" id="count"></div>
   </div>
 </section>
 <script>
-const LIMIT = 18;
+// Every video, in a loop: the one in the middle is big, 3 on each side get
+// smaller. Only the 9 around the middle are in the page, so 200+ videos stay light.
 const fmt = new Intl.NumberFormat("en",{notation:"compact",maximumFractionDigits:1});
 const GEN=/^(explore|اكسبلور|fyp|viral|trending|shorts|kuwait|الكويت|كويت|food|kuwaitfood|contentmaker|التغطيه|explorepage|ترند)$/i;
-const name=v=>{const p=v.title.replace(/#\S+/g,"").trim();if(p.replace(/[^\p{L}\p{N}]/gu,"").length>=3)return p;return (v.title.match(/#[^\s#]+/g)||[]).map(t=>t.slice(1).replace(/_/g," ")).filter(t=>!GEN.test(t)).slice(0,2).join(" · ")||"فيديو من الكويت"};
+const name=v=>{const p=v.title.replace(/#S+/g,"").trim();if(p.replace(/[^p{L}p{N}]/gu,"").length>=3)return p;return (v.title.match(/#[^s#]+/g)||[]).map(t=>t.slice(1).replace(/_/g," ")).filter(t=>!GEN.test(t)).slice(0,2).join(" · ")||"فيديو من الكويت"};
 const lists={new:l=>[...l].sort((a,b)=>new Date(b.date)-new Date(a.date)),views:l=>[...l].sort((a,b)=>b.views-a.views),eng:l=>[...l].sort((a,b)=>b.likes-a.likes||b.comments-a.comments)};
 const params=new URLSearchParams(location.search);
-let all=[],list=[],sort=params.get("sort")||"new",idx=+(params.get("i")||0);
 const flow=document.getElementById("flow");
 const mobile=()=>innerWidth<760;
+const SIDE=4;
+let all=[],list=[],maxLikes=1,sort=params.get("sort")||"new";
+let pos=+(params.get("i")||0); // keeps counting past the end, so the loop never jumps back
+const at=p=>((p%list.length)+list.length)%list.length;
 
-function build(){
-  list=lists[sort](all).slice(0,LIMIT);
-  const maxLikes=Math.max(...list.map(v=>v.likes));
-  flow.innerHTML=list.map((v,i)=>{
-    const badge=sort==="new"?(Date.now()-new Date(v.date)<7*864e5?'<span class="new">جديد</span>':""):`<span class="rank">#${i+1}</span>`;
-    return `<div class="slide" data-i="${i}" style="background-image:url(https://i.ytimg.com/vi/${v.id}/oardefault.jpg)">${badge}
-      <button class="play" aria-label="شغّل">▶</button>
-      <div class="info"><div class="v">${sort==="eng"?fmt.format(v.likes)+"<small>لايك</small>":fmt.format(v.views)+"<small>مشاهدة</small>"}</div>
-      <div class="t">${name(v)}</div>
-      <div class="s more">${sort==="eng"?`<span><b>${fmt.format(v.comments)}</b> تعليق</span><span><b>${fmt.format(v.views)}</b> مشاهدة</span>`:`<span><b>${fmt.format(v.likes)}</b> لايك</span><span><b>${fmt.format(v.comments)}</b> تعليق</span>`}</div>
-      ${sort==="eng"?`<div class="bar more"><i style="width:${v.likes/maxLikes*100}%"></i></div>`:""}</div></div>`}).join("");
-  document.getElementById("dots").innerHTML=list.map((_,i)=>`<button data-i="${i}" aria-label="فيديو ${i+1}"></button>`).join("");
-  idx=Math.min(idx,list.length-1);
-  layout();
+function slideHtml(p){
+  const i=at(p),v=list[i];
+  const badge=sort==="new"?(Date.now()-new Date(v.date)<7*864e5?'<span class="new">جديد</span>':""):`<span class="rank">#${i+1}</span>`;
+  return `<div class="slide" data-p="${p}" style="background-image:url(https://i.ytimg.com/vi/${v.id}/oardefault.jpg)">${badge}
+    <button class="play" aria-label="شغّل">▶</button>
+    <div class="info"><div class="v">${sort==="eng"?fmt.format(v.likes)+"<small>لايك</small>":fmt.format(v.views)+"<small>مشاهدة</small>"}</div>
+    <div class="t">${name(v)}</div>
+    <div class="s more">${sort==="eng"?`<span><b>${fmt.format(v.comments)}</b> تعليق</span><span><b>${fmt.format(v.views)}</b> مشاهدة</span>`:`<span><b>${fmt.format(v.likes)}</b> لايك</span><span><b>${fmt.format(v.comments)}</b> تعليق</span>`}</div>
+    ${sort==="eng"?`<div class="bar more"><i style="width:${v.likes/maxLikes*100}%"></i></div>`:""}</div></div>`;
 }
 
 // RTL: the next video comes in from the left.
-function layout(){
+function place(s){
   const gap=mobile()?150:250;
-  flow.querySelectorAll(".slide").forEach(s=>{
-    const d=+s.dataset.i-idx, a=Math.abs(d);
-    const scale=a===0?1:a===1?.74:a===2?.56:.45;
-    const x=-Math.sign(d)*(a===0?0:gap+(a-1)*gap*.62);
-    s.style.transform=`translateX(${x}px) scale(${scale})`;
-    s.style.opacity=a>3?0:a===0?1:a===1?.92:.6;
-    s.style.filter=a?`brightness(${a===1?.8:.6}) saturate(.85)`:"none";
-    s.style.zIndex=20-a;
-    s.style.pointerEvents=a>3?"none":"";
-    s.classList.toggle("on",a===0);
-    if(a!==0)s.querySelector("iframe")?.remove();
-  });
-  document.querySelectorAll("#dots button").forEach((b,i)=>b.classList.toggle("on",i===idx));
-  document.getElementById("count").textContent=`${idx+1} من ${list.length}`;
+  const d=+s.dataset.p-pos,a=Math.abs(d);
+  const scale=a===0?1:a===1?.74:a===2?.56:.45;
+  const x=-Math.sign(d)*(a===0?0:gap+(a-1)*gap*.62);
+  s.style.transform=`translateX(${x}px) scale(${scale})`;
+  s.style.opacity=a>3?0:a===0?1:a===1?.92:.6;
+  s.style.filter=a?`brightness(${a===1?.8:.6}) saturate(.85)`:"none";
+  s.style.zIndex=20-a;
+  s.style.pointerEvents=a>3?"none":"";
+  s.classList.toggle("on",a===0);
+  if(a!==0)s.querySelector("iframe")?.remove();
 }
-const go=i=>{idx=Math.max(0,Math.min(list.length-1,i));layout()};
+
+function layout(){
+  const keep=new Set();
+  for(let p=pos-SIDE;p<=pos+SIDE;p++)keep.add(p);
+  flow.querySelectorAll(".slide").forEach(s=>{if(!keep.has(+s.dataset.p))s.remove()});
+  const have=new Set([...flow.querySelectorAll(".slide")].map(s=>+s.dataset.p));
+  for(const p of keep)if(!have.has(p)){
+    flow.insertAdjacentHTML("beforeend",slideHtml(p));
+    const s=flow.lastElementChild;s.style.transition="none";place(s);s.offsetWidth;s.style.transition="";
+  }
+  flow.querySelectorAll(".slide").forEach(place);
+  document.getElementById("prog").style.width=(at(pos)+1)/list.length*100+"%";
+  document.getElementById("count").textContent=`${at(pos)+1} من ${list.length}`;
+}
+const go=p=>{pos=p;layout()};
+
+function build(){
+  list=lists[sort](all);
+  maxLikes=Math.max(1,...list.map(v=>v.likes));
+  flow.innerHTML="";
+  pos=0;
+  layout();
+}
 
 flow.addEventListener("click",e=>{
   const s=e.target.closest(".slide");if(!s)return;
-  const i=+s.dataset.i;
-  if(i!==idx)return go(i);
+  const p=+s.dataset.p;
+  if(p!==pos)return go(p);
   if(e.target.closest(".play")&&!s.querySelector("iframe"))
-    s.insertAdjacentHTML("beforeend",`<iframe src="https://www.youtube.com/embed/${list[i].id}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`);
+    s.insertAdjacentHTML("beforeend",`<iframe src="https://www.youtube.com/embed/${list[at(p)].id}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`);
 });
-document.getElementById("prev").onclick=()=>go(idx-1);
-document.getElementById("next").onclick=()=>go(idx+1);
-document.getElementById("dots").onclick=e=>{const b=e.target.closest("button");if(b)go(+b.dataset.i)};
-flow.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(idx+1);if(e.key==="ArrowRight")go(idx-1)});
+document.getElementById("prev").onclick=()=>go(pos-1);
+document.getElementById("next").onclick=()=>go(pos+1);
+flow.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(pos+1);if(e.key==="ArrowRight")go(pos-1)});
 // swipe
 let sx=null;
 flow.addEventListener("pointerdown",e=>{sx=e.clientX});
-flow.addEventListener("pointerup",e=>{if(sx==null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>40)go(idx+(dx>0?1:-1))});
-addEventListener("resize",layout);
+flow.addEventListener("pointerup",e=>{if(sx==null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>40)go(pos+(dx>0?1:-1))});
+addEventListener("resize",()=>flow.querySelectorAll(".slide").forEach(place));
 document.querySelectorAll("[data-sort]").forEach(b=>{
   b.classList.toggle("on",b.dataset.sort===sort);
-  b.onclick=()=>{sort=b.dataset.sort;idx=0;document.querySelectorAll("[data-sort]").forEach(x=>x.classList.toggle("on",x===b));build()}});
-fetch("../data/videos.json").then(r=>r.json()).then(d=>{all=d.videos;document.getElementById("sum").textContent=`${d.count} فيديو · ${fmt.format(d.totals.views)} مشاهدة · بتتحدث كل ساعة`;build()});
+  b.onclick=()=>{sort=b.dataset.sort;document.querySelectorAll("[data-sort]").forEach(x=>x.classList.toggle("on",x===b));build()}});
+fetch("../data/videos.json").then(r=>r.json()).then(d=>{all=d.videos;document.getElementById("sum").textContent=`${d.count} فيديو · ${fmt.format(d.totals.views)} مشاهدة · بتتحدث كل ساعة`;const start=pos;build();go(start)});
 </script>
 </body>
 </html>
