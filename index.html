@@ -8,6 +8,7 @@
 <meta property="og:title" content="كسّار | Kassar Reviews">
 <meta property="og:description" content="تجارب حقيقية.. صفر مجاملات. احجز ريل على واتساب.">
 <link rel="icon" href="img/favicon.png">
+<script>document.documentElement.classList.add("anim");setTimeout(()=>document.documentElement.classList.remove("anim"),3000)</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Permanent+Marker&family=Readex+Pro:wght@400;600;700&family=Anton&family=Noto+Kufi+Arabic:wght@600;800;900&family=IBM+Plex+Sans+Arabic:wght@400;600&family=Bungee&display=swap">
@@ -80,32 +81,40 @@ img{display:block;max-width:100%}
 .head h2{margin:0;font:400 clamp(2rem,4vw,3rem)/1 "Lalezar"}
 .head h2::after{content:"";display:block;width:64px;height:6px;background:var(--red);margin-top:10px;border-radius:3px;transform:rotate(-2deg)}
 .head a{color:var(--ink);font-weight:700;white-space:nowrap}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
 .filters button{font:inherit;cursor:pointer;background:transparent;color:var(--ink);border:2px solid var(--ink);padding:6px 16px;border-radius:99px;font-weight:700;font-size:.9rem}
 .filters button.on{background:var(--ink);color:var(--yellow)}
-.filters button:focus-visible,.more:focus-visible,.card .play:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.filters button:focus-visible,.ctrl > button:focus-visible,.slide .play:focus-visible,.flow:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 .head .sub{margin:14px 0 0;color:var(--muted);font-size:.92rem}
-.card .bg{aspect-ratio:9/14;background-color:#2a2420}
-.card .play{position:absolute;inset:0;z-index:2;border:0;padding:0;background:transparent;cursor:pointer}
-.card .bg::after{z-index:1;pointer-events:none}
-.card iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
-.card.playing .bg::after,.card.playing .tag{display:none}
-.card h3{font-size:1.15rem;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.card .meta{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:.8rem;color:var(--muted);direction:rtl}
-.card .meta b{color:var(--ink);font-weight:700}
-.more-row{display:flex;justify-content:center;margin-top:26px}
-.more{font:inherit;font-weight:700;cursor:pointer;background:var(--ink);color:var(--yellow);border:0;padding:12px 26px;border-radius:99px}
-.more[hidden]{display:none}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 10px 26px rgb(40 20 10 / .12)}
-.card .bg{aspect-ratio:4/5;position:relative}
-.card .bg::after{content:"▶";position:absolute;left:12px;bottom:12px;width:42px;height:42px;border-radius:50%;background:rgb(30 26 23 / .75);color:#fff;display:grid;place-items:center;font-size:.9rem}
-.tag{position:absolute;top:10px;right:10px;background:var(--red);color:#fff;font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:4px;z-index:1}
-.tag.y{background:var(--yellow);color:var(--ink)}
-.card .body{padding:12px 14px 14px}
-.card h3{margin:0 0 2px;font:400 1.3rem/1.2 "Lalezar"}
-.card h3 em{font-style:normal;color:var(--red)}
-.card small{color:var(--muted)}
+
+/* videos: coverflow, the middle one big, 3 smaller on each side */
+.reels{overflow:hidden}
+.flow{position:relative;height:640px;margin-top:30px;touch-action:pan-y;user-select:none}
+.slide{--w:340px;position:absolute;top:0;left:50%;width:var(--w);margin-left:calc(var(--w) / -2);aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#2a2420 center/cover;cursor:pointer;transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .55s,filter .55s,box-shadow .55s;box-shadow:0 14px 30px rgb(60 25 5 / .18)}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgb(0 0 0 / .88) 0%,rgb(0 0 0 / .3) 36%,transparent 58%)}
+.slide.on{cursor:default;border:9px solid var(--ink);box-shadow:0 34px 70px rgb(60 25 5 / .35)}
+.slide.on::before{content:"";position:absolute;top:10px;left:50%;width:70px;height:8px;margin-left:-35px;border-radius:9px;background:var(--ink);z-index:4}
+.slide iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:5}
+.slide .info{position:absolute;z-index:2;inset:auto 22px 22px;color:#fff}
+.slide:not(.on) .info .more{display:none}
+.slide .v{font:400 2.4rem/1 "Bungee";color:var(--yellow);direction:ltr;text-align:right}
+.slide .v small{font:600 .85rem "Readex Pro";color:#fff;margin-inline-start:8px}
+.slide .t{margin:8px 0 6px;font:400 1.45rem/1.25 "Lalezar";display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.slide .s{display:flex;gap:14px;font-size:.85rem;opacity:.9}
+.slide .s b{color:var(--yellow);direction:ltr;display:inline-block}
+.slide .lk{height:5px;border-radius:5px;background:rgb(255 255 255 / .2);margin-top:10px;overflow:hidden}
+.slide .lk i{display:block;height:100%;background:var(--yellow)}
+.slide .rank{position:absolute;top:26px;right:18px;z-index:3;width:58px;height:58px;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font:400 1.2rem/1 "Bungee";transform:rotate(-8deg);box-shadow:0 6px 14px rgb(0 0 0 / .3)}
+.slide .new{position:absolute;top:28px;right:18px;z-index:3;background:var(--red);color:#fff;font-weight:700;font-size:.8rem;padding:5px 12px;border-radius:99px}
+.slide .play{position:absolute;z-index:3;top:50%;left:50%;width:90px;height:90px;margin:-45px 0 0 -45px;border-radius:50%;border:0;background:var(--yellow);color:var(--ink);font-size:1.9rem;cursor:pointer;box-shadow:0 0 0 12px rgb(255 210 63 / .25);transition:transform .3s,opacity .3s}
+.slide .play:hover{transform:scale(1.08)}
+.slide:not(.on) .play{opacity:0;transform:scale(.5);pointer-events:none}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:6px}
+.ctrl > button{width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);background:transparent;color:var(--ink);font-size:1.3rem;cursor:pointer;transition:.2s}
+.ctrl > button:hover{background:var(--ink);color:var(--yellow)}
+.prog{width:min(360px,60vw);height:6px;border-radius:6px;background:#d9ccbc;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--orange);border-radius:6px;transition:width .45s}
+.count{text-align:center;color:var(--muted);font-weight:600;font-size:.88rem;margin-top:10px}
 
 /* 3 · about: newspaper (2) */
 .about{position:relative;background:var(--paper);padding:64px 32px}
@@ -219,13 +228,24 @@ img{display:block;max-width:100%}
   .ticket small{font-size:.7rem}
   .phone{width:128px;border-width:5px;border-radius:18px}
   .reels,.about,.band,.clips,.cta{padding-inline:16px}
-  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .head{flex-wrap:wrap}
+  .flow{height:500px}
+  .slide{--w:260px;border-radius:24px}
+  .slide.on{border-width:6px}
+  .slide .v{font-size:1.9rem}
+  .slide .t{font-size:1.2rem}
+  .ctrl > button{display:none}
   .about .cols,.band .in{grid-template-columns:1fr}
   .stamp{top:-14px;left:-6px;width:84px;height:84px;font-size:.7rem}
   .clip-wall{grid-template-columns:1fr}
   .clip:nth-child(2){margin-top:0}
 }
-@media (prefers-reduced-motion:reduce){.ticker span{animation:none}}
+/* motion.js reveals the hero; hidden only until it starts (3s fallback in <head>) */
+.anim .hero > .name,.anim .hero .visual,.anim .hero-in,.anim .bar,.anim .ticker{visibility:hidden}
+.btn,.pill,.cta .links a,.filters button,.ghost{transition:transform .25s,background-color .25s,color .25s,box-shadow .25s}
+.btn:hover,.pill:hover,.cta .links a:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgb(30 26 23 / .25)}
+.filters button:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.ticker span{animation:none}.slide{transition:none}.anim *{visibility:visible!important}}
 </style>
 </head>
 <body>
@@ -268,8 +288,13 @@ img{display:block;max-width:100%}
       <button type="button" data-sort="views" aria-pressed="false">الأكثر مشاهدة</button>
       <button type="button" data-sort="eng" aria-pressed="false">الأكثر تفاعل</button>
     </div>
-    <div class="cards" id="yt-cards"></div>
-    <div class="more-row"><button type="button" class="more" id="yt-more">فيديوهات أكتر</button></div>
+    <div class="flow" id="yt-flow" tabindex="0" aria-roledescription="carousel" aria-label="فيديوهات القناة"></div>
+    <div class="ctrl">
+      <button type="button" id="yt-prev" aria-label="السابق">→</button>
+      <div class="prog" aria-hidden="true"><i id="yt-prog"></i></div>
+      <button type="button" id="yt-next" aria-label="التالي">←</button>
+    </div>
+    <div class="count" id="yt-count" aria-live="polite"></div>
   </div>
 </section>
 
@@ -336,6 +361,9 @@ img{display:block;max-width:100%}
   </div>
 </section>
 
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
 <script src="app.js" defer></script>
+<script src="motion.js" defer></script>
 </body>
 </html>
