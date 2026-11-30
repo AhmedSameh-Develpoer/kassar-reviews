@@ -186,7 +186,6 @@ async function readWatchPage(id) {
   };
 }
 
-const compact = new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 });
 
 async function viaPages(oldById) {
   const items = await listUploads();
@@ -207,9 +206,13 @@ async function viaPages(oldById) {
       }
       const old = oldById.get(it.id) ?? {};
       const f = feed.get(it.id) ?? {};
-      // The listing rounds past 1K: keep the last exact count while it still rounds the same.
+      // The listing cuts past 1K ("1,250" shows as "1.2K"): keep the last exact
+      // count while it still falls inside what the listing shows.
       let views = it.views ?? old.views ?? 0;
-      if (old.views != null && it.views != null && it.views >= 1000 && compact.format(old.views) === compact.format(it.views)) views = old.views;
+      if (old.views != null && it.views != null && it.views >= 1000) {
+        const step = 10 ** (String(it.views).length - 2);
+        if (old.views >= it.views && old.views < it.views + step) views = old.views;
+      }
       if (f.views != null) views = f.views;
       videos[i] = {
         id: it.id,
