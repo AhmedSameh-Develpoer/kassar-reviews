@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videos Proposal</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@400;600;700&family=Bungee&display=swap">
+<style>
+:root{--orange:#ec5a2b;--orange-deep:#c9431a;--yellow:#ffd23f;--cream:#f4ede2;--ink:#1e1a17;--red:#e23b2e;--muted:#6a5d52}
+*{box-sizing:border-box}
+html,body{margin:0;overflow-x:clip}
+body{background:var(--cream);color:var(--ink);font:400 16px/1.6 "Readex Pro",Tahoma,sans-serif}
+.reels{padding:70px 32px 64px}
+.wrap{max-width:1240px;margin:0 auto}
+.head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:22px}
+.head h2{margin:0;font:400 clamp(2rem,4vw,3rem)/1 "Lalezar"}
+.head h2::after{content:"";display:block;width:64px;height:6px;background:var(--red);margin-top:10px;border-radius:3px;transform:rotate(-2deg)}
+.head p{margin:12px 0 0;color:var(--muted);font-size:.92rem}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font:inherit;cursor:pointer;background:transparent;color:var(--ink);border:2px solid var(--ink);padding:6px 16px;border-radius:99px;font-weight:700;font-size:.9rem}
+.filters button.on{background:var(--ink);color:var(--yellow)}
+
+/* stage: big player + slider */
+.stage{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:36px;align-items:center;margin-top:26px}
+.player{position:relative;width:100%;aspect-ratio:9/16;border-radius:30px;border:9px solid var(--ink);background:#000 center/cover;box-shadow:0 30px 60px rgb(60 25 5 / .28);overflow:hidden}
+.player::before{content:"";position:absolute;top:10px;left:50%;width:70px;height:8px;margin-left:-35px;border-radius:9px;background:var(--ink);z-index:4}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player .shade{position:absolute;inset:auto 0 0;padding:70px 20px 20px;background:linear-gradient(0deg,rgb(0 0 0 / .85),transparent);color:#fff}
+.player .big{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:var(--yellow);color:var(--ink);font-size:1.8rem;cursor:pointer;box-shadow:0 0 0 10px rgb(255 210 63 / .25)}
+.player h3{margin:0 0 8px;font:400 1.5rem/1.2 "Lalezar"}
+.nums{display:flex;gap:16px;font-size:.85rem}
+.nums b{font:400 1.25rem/1 "Bungee";color:var(--yellow);direction:ltr;display:inline-block;margin-inline-end:4px}
+.label{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:.78rem;padding:4px 12px;border-radius:99px;margin-bottom:10px}
+
+.side h4{margin:0 0 14px;font:400 1.5rem/1 "Lalezar"}
+.track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#2a2420 center/cover;cursor:pointer;border:0;padding:0;font:inherit;text-align:right;color:#fff;box-shadow:0 14px 30px rgb(60 25 5 / .18);transition:transform .25s,box-shadow .25s;outline-offset:3px}
+.card:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 22px 40px rgb(60 25 5 / .3)}
+.card.on{outline:4px solid var(--orange)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgb(0 0 0 / .88) 0%,rgb(0 0 0 / .35) 38%,transparent 60%)}
+.card .rank{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font:400 1rem/1 "Bungee";transform:rotate(-8deg);box-shadow:0 6px 14px rgb(0 0 0 / .3)}
+.card .new{position:absolute;top:12px;right:12px;z-index:2;background:var(--red);font-weight:700;font-size:.75rem;padding:4px 10px;border-radius:99px}
+.card .play{position:absolute;z-index:2;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgb(255 210 63 / .95);color:var(--ink);display:grid;place-items:center;font-size:1.1rem;transform:scale(.6);opacity:0;transition:.25s}
+.card:hover .play{transform:none;opacity:1}
+.card .info{position:absolute;z-index:2;inset:auto 14px 14px}
+.card .v{font:400 1.7rem/1 "Bungee";color:var(--yellow);direction:ltr;text-align:right}
+.card .v small{font:600 .75rem "Readex Pro";color:#fff;margin-inline-start:6px}
+.card .t{margin:6px 0 4px;font-weight:700;font-size:.9rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.card .s{display:flex;gap:10px;font-size:.75rem;opacity:.85}
+.bar{height:4px;border-radius:4px;background:rgb(255 255 255 / .2);margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--yellow)}
+
+.pager{display:flex;align-items:center;justify-content:space-between;margin-top:20px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:transparent;font-size:1.2rem;cursor:pointer}
+.arrows button:hover{background:var(--ink);color:var(--yellow)}
+.dots{display:flex;gap:6px}
+.dots button{width:10px;height:10px;border-radius:9px;border:0;background:#cdbfae;padding:0;cursor:pointer;transition:width .25s}
+.dots button.on{width:30px;background:var(--orange)}
+.pager small{color:var(--muted);font-weight:600}
+
+@media (max-width:760px){
+  .reels{padding-inline:16px}
+  .head{flex-direction:column;align-items:start}
+  .stage{grid-template-columns:1fr;gap:22px}
+  .player{max-width:320px;margin:0 auto}
+  .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px;scrollbar-width:none}
+  .track .card{flex:0 0 58%;scroll-snap-align:start}
+  .pager .arrows,.pager .dots{display:none}
+}
+</style>
+</head>
+<body>
+<section class="reels">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>فيديوهات القناة</h2><p id="sum"></p></div>
+      <div class="filters">
+        <button data-sort="new" class="on">الأحدث</button>
+        <button data-sort="views">الأكثر مشاهدة</button>
+        <button data-sort="eng">الأكثر تفاعل</button>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="player" id="player"></div>
+      <div class="side">
+        <h4 id="sideTitle"></h4>
+        <div class="track" id="track"></div>
+        <div class="pager">
+          <div class="arrows"><button id="prev" aria-label="السابق">→</button><button id="next" aria-label="التالي">←</button></div>
+          <div class="dots" id="dots"></div>
+          <small id="pageNo"></small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+const PER = innerWidth < 760 ? 10 : 3, PAGES = innerWidth < 760 ? 1 : 6;
+const fmt = new Intl.NumberFormat("en",{notation:"compact",maximumFractionDigits:1});
+const GEN=/^(explore|اكسبلور|fyp|viral|trending|shorts|kuwait|الكويت|كويت|food|kuwaitfood|contentmaker|التغطيه|explorepage|ترند)$/i;
+const name=v=>{const p=v.title.replace(/#\S+/g,"").trim();if(p.replace(/[^\p{L}\p{N}]/gu,"").length>=3)return p;return (v.title.match(/#[^\s#]+/g)||[]).map(t=>t.slice(1).replace(/_/g," ")).filter(t=>!GEN.test(t)).slice(0,2).join(" · ")||"فيديو من الكويت"};
+let all=[],sort="new",page=0,cur=null;
+const lists={new:l=>[...l].sort((a,b)=>new Date(b.date)-new Date(a.date)),views:l=>[...l].sort((a,b)=>b.views-a.views),eng:l=>l.filter(v=>v.views>=1000).sort((a,b)=>b.engagement-a.engagement)};
+const titles={new:"آخر ما نزل",views:"الأعلى مشاهدة",eng:"الجمهور اتفاعل معاها أكتر"};
+const thumb=id=>`url(https://i.ytimg.com/vi/${id}/oardefault.jpg)`;
+function feature(v,play){cur=v;const p=document.getElementById("player");p.style.backgroundImage=thumb(v.id);
+ p.innerHTML=play?`<iframe src="https://www.youtube.com/embed/${v.id}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`:
+ `<button class="big" aria-label="شغّل">▶</button><div class="shade"><span class="label">${sort==="views"?"الأعلى مشاهدة":sort==="eng"?"الأعلى تفاعل":"الأحدث"}</span><h3>${name(v)}</h3><div class="nums"><span><b>${fmt.format(v.views)}</b> مشاهدة</span><span><b>${fmt.format(v.likes)}</b> لايك</span><span><b>${v.engagement}%</b> تفاعل</span></div></div>`;
+ p.querySelector(".big")?.addEventListener("click",()=>feature(v,true));
+ document.querySelectorAll(".card").forEach(c=>c.classList.toggle("on",c.dataset.id===v.id));}
+function render(){const l=lists[sort](all).slice(0,PER*PAGES);const n=Math.ceil(l.length/PER);page=Math.min(page,n-1);
+ const maxEng=Math.max(...l.map(v=>v.engagement));
+ document.getElementById("sideTitle").textContent=titles[sort];
+ document.getElementById("track").innerHTML=l.slice(page*PER,page*PER+PER).map((v,i)=>{const r=page*PER+i+1;
+  const badge=sort==="new"?(Date.now()-new Date(v.date)<7*864e5?'<span class="new">جديد</span>':""):`<span class="rank">#${r}</span>`;
+  return `<button class="card" data-id="${v.id}" style="background-image:${thumb(v.id)}">${badge}<span class="play">▶</span><div class="info"><div class="v">${fmt.format(v.views)}<small>مشاهدة</small></div><div class="t">${name(v)}</div><div class="s"><span>❤ ${fmt.format(v.likes)}</span><span>💬 ${fmt.format(v.comments)}</span></div>${sort==="eng"?`<div class="bar"><i style="width:${v.engagement/maxEng*100}%"></i></div>`:""}</div></button>`}).join("");
+ document.getElementById("dots").innerHTML=Array.from({length:n},(_,i)=>`<button class="${i===page?"on":""}" data-p="${i}" aria-label="صفحة ${i+1}"></button>`).join("");
+ document.getElementById("pageNo").textContent=`${page+1} / ${n}`;
+ document.querySelectorAll(".card").forEach(c=>c.onclick=()=>feature(all.find(v=>v.id===c.dataset.id),true));
+ document.querySelectorAll(".dots button").forEach(b=>b.onclick=()=>{page=+b.dataset.p;render()});
+ if(!cur||!l.includes(cur))feature(l[0]);else document.querySelectorAll(".card").forEach(c=>c.classList.toggle("on",c.dataset.id===cur.id));}
+document.getElementById("prev").onclick=()=>{page=Math.max(0,page-1);render()};
+document.getElementById("next").onclick=()=>{page++;render()};
+document.querySelectorAll("[data-sort]").forEach(b=>b.onclick=()=>{sort=b.dataset.sort;page=0;cur=null;document.querySelectorAll("[data-sort]").forEach(x=>x.classList.toggle("on",x===b));render()});
+fetch("../data/videos.json").then(r=>r.json()).then(d=>{all=d.videos;document.getElementById("sum").textContent=`${d.count} فيديو · ${fmt.format(d.totals.views)} مشاهدة · بتتحدث كل ساعة`;render()});
+</script>
+</body>
+</html>
