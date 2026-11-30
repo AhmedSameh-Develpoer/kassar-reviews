@@ -28,11 +28,11 @@ img{display:block;max-width:100%}
 
 /* top bar */
 .bar{position:absolute;top:0;inset-inline:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:24px 40px}
-.logo{font:400 1.8rem/1 "Lalezar";color:var(--yellow)}
-.logo small{display:block;font:600 .66rem/1.4 "Readex Pro";color:var(--cream);opacity:.9}
-.bar nav{display:flex;gap:22px;font-weight:600;font-size:.9rem}
+.logo{font:400 2.2rem/1 "Lalezar";color:var(--yellow)}
+.logo small{display:block;font:600 .78rem/1.4 "Readex Pro";color:var(--cream);opacity:.9}
+.bar nav{display:flex;gap:32px;font-weight:700;font-size:1.12rem}
 .bar nav a{color:var(--cream);text-decoration:none}
-.pill{background:var(--cream);color:var(--orange-deep);font-weight:700;padding:9px 18px;border-radius:99px;text-decoration:none;font-size:.9rem;white-space:nowrap}
+.pill{background:var(--cream);color:var(--orange-deep);font-weight:700;padding:11px 22px;border-radius:99px;text-decoration:none;font-size:1.05rem;white-space:nowrap}
 
 /* 1 · hero: giant name (6) in orange (4) */
 .hero{--meW:716px;--nameS:clamp(8rem,22vw,19rem);position:relative;height:min(860px,100svh);min-height:680px;background:var(--orange);overflow:hidden}
@@ -182,6 +182,9 @@ img{display:block;max-width:100%}
 .fan .lbl{position:absolute;z-index:3;top:4px;left:50%;transform:translateX(-50%) rotate(-3deg);background:var(--red);color:#fff;font:700 .85rem/1 "Readex Pro";padding:8px 14px;border-radius:99px;white-space:nowrap}
 .note{max-width:1240px;margin:0 auto;padding:22px 16px 40px;color:#bdb3a7;font-size:.95rem}
 
+@media (min-width:761px) and (max-width:1000px){
+  .bar nav{gap:18px;font-size:.98rem}
+}
 @media (min-width:761px) and (max-width:1440px){
   .hero-in{grid-template-columns:minmax(0,1fr) minmax(0,38vw) minmax(0,1fr);padding-inline:40px}
   .hero{--meW:min(690px,50vw)}
