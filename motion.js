@@ -18,7 +18,7 @@
   hero
     .from(".hero > .name", { yPercent: 40, scale: 0.82, autoAlpha: 0, duration: 1.2, ease: "expo.out" })
     .from(".hero .visual", { y: 140, autoAlpha: 0, duration: 1.1, ease: "expo.out" }, 0.25)
-    .from(".bar > *", { y: -24, autoAlpha: 0, stagger: 0.08, duration: 0.6 }, 0.35)
+    .from(".bar > *", { y: -24, autoAlpha: 0, stagger: 0.08, duration: 0.6, clearProps: "transform" }, 0.35)
     .from(".hero .say > *", { y: 34, autoAlpha: 0, stagger: 0.1, duration: 0.8 }, 0.55)
     .from(".hero .stats3 > div", { y: 26, autoAlpha: 0, stagger: 0.1, duration: 0.7 }, 0.7)
     .from(".hero .side > a", { y: 20, autoAlpha: 0, stagger: 0.1, duration: 0.6, clearProps: "transform" }, 0.9)

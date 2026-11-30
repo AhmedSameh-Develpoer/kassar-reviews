@@ -27,7 +27,7 @@ img{display:block;max-width:100%}
 .wrap{max-width:1240px;margin:0 auto}
 
 /* top bar */
-.bar{position:absolute;top:0;inset-inline:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 32px}
+.bar{position:absolute;top:0;inset-inline:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:24px 40px}
 .logo{font:400 1.8rem/1 "Lalezar";color:var(--yellow)}
 .logo small{display:block;font:600 .66rem/1.4 "Readex Pro";color:var(--cream);opacity:.9}
 .bar nav{display:flex;gap:22px;font-weight:600;font-size:.9rem}
@@ -35,12 +35,13 @@ img{display:block;max-width:100%}
 .pill{background:var(--cream);color:var(--orange-deep);font-weight:700;padding:9px 18px;border-radius:99px;text-decoration:none;font-size:.9rem;white-space:nowrap}
 
 /* 1 · hero: giant name (6) in orange (4) */
-.hero{position:relative;height:min(860px,100svh);min-height:680px;background:var(--orange);overflow:hidden}
+.hero{--meW:716px;--nameS:clamp(8rem,22vw,19rem);position:relative;height:min(860px,100svh);min-height:680px;background:var(--orange);overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(620px 520px at 30% 70%,rgb(255 210 63 / .28),transparent 70%)}
 .hero::after{content:"";position:absolute;inset:auto 0 0;height:38%;background:linear-gradient(0deg,rgb(150 40 5 / .35),transparent);z-index:1}
 
 .hero-in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px) minmax(0,1fr);gap:24px;height:100%;max-width:1480px;margin:0 auto;padding:100px 48px 0}
-.hero > .name{position:absolute;z-index:1;inset-inline:0;top:96px;margin:0;text-align:center;font:900 clamp(8rem,22vw,19rem)/1 "Noto Kufi Arabic";color:var(--yellow);text-shadow:0 7px 0 var(--orange-deep)}
+/* the name follows the photo: its box ends 75% of the photo up from the photo's bottom, never above the nav */
+.hero > .name{position:absolute;z-index:1;inset-inline:0;top:max(80px,calc(clamp(680px,100svh,860px) + 4px - var(--meW) * .75 - var(--nameS)));margin:0;text-align:center;font:900 var(--nameS)/1 "Noto Kufi Arabic";color:var(--yellow);text-shadow:0 7px 0 var(--orange-deep)}
 .hero .say{position:relative;z-index:3;align-self:end;padding-bottom:120px;color:var(--cream);max-width:440px}
 .hero .side{position:relative;z-index:3;align-self:end;padding-bottom:120px;color:var(--cream);display:flex;flex-direction:column;align-items:flex-end;text-align:right}
 .hero .kicker{display:inline-flex;align-items:center;gap:10px;margin:0 0 16px;font-weight:700;font-size:1rem;color:var(--yellow)}
@@ -56,7 +57,7 @@ img{display:block;max-width:100%}
 .hero .stats3 small{font-size:.85rem;opacity:.9;white-space:nowrap}
 .hero .ghost{color:var(--cream);font-weight:700;text-decoration:none;border-bottom:2px solid rgb(255 246 236 / .5);padding-bottom:2px;margin-top:14px}
 .hero .visual{position:relative;min-height:0}
-.hero .visual .me{position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);width:min(720px,128%);aspect-ratio:1;background-image:var(--i-brandcut);background-size:contain;background-repeat:no-repeat;background-position:center bottom;filter:drop-shadow(0 20px 40px rgb(90 20 0 / .3))}
+.hero .visual .me{position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);width:var(--meW);aspect-ratio:1;background-image:var(--i-brandcut);background-size:contain;background-repeat:no-repeat;background-position:center bottom;filter:drop-shadow(0 20px 40px rgb(90 20 0 / .3))}
 .floats{position:absolute;inset:0;z-index:1;pointer-events:none}
 .float{position:absolute;width:150px;aspect-ratio:9/16;border-radius:22px;border:6px solid var(--ink);background-size:cover;background-position:center;box-shadow:0 0 0 1px rgb(255 255 255 / .15),0 22px 44px rgb(90 20 0 / .4)}
 .float::before{content:"";position:absolute;top:7px;left:50%;width:40px;height:6px;margin-left:-20px;border-radius:9px;background:var(--ink)}
@@ -183,7 +184,7 @@ img{display:block;max-width:100%}
 
 @media (min-width:761px) and (max-width:1440px){
   .hero-in{grid-template-columns:minmax(0,1fr) minmax(0,38vw) minmax(0,1fr);padding-inline:40px}
-  .hero .visual .me{width:min(690px,50vw)}
+  .hero{--meW:min(690px,50vw)}
   .hero .say{max-width:none}
   .hero h1{font-size:clamp(2.4rem,3.6vw,3.6rem)}
   .hero .say p{font-size:1.02rem}
@@ -242,9 +243,10 @@ img{display:block;max-width:100%}
 }
 /* motion.js reveals the hero; hidden only until it starts (3s fallback in <head>) */
 .anim .hero > .name,.anim .hero .visual,.anim .hero-in,.anim .bar,.anim .ticker{visibility:hidden}
-.btn,.pill,.cta .links a,.filters button,.ghost{transition:transform .25s,background-color .25s,color .25s,box-shadow .25s}
-.btn:hover,.pill:hover,.cta .links a:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgb(30 26 23 / .25)}
-.filters button:hover{transform:translateY(-2px)}
+/* hover lift uses `translate`, not `transform`, so it never fights the GSAP intro */
+.btn,.pill,.cta .links a,.filters button,.ghost{transition:translate .25s,background-color .25s,color .25s,box-shadow .25s}
+.btn:hover,.pill:hover,.cta .links a:hover{translate:0 -3px;box-shadow:0 10px 22px rgb(30 26 23 / .25)}
+.filters button:hover{translate:0 -2px}
 @media (prefers-reduced-motion:reduce){.ticker span{animation:none}.slide{transition:none}.anim *{visibility:visible!important}}
 </style>
 </head>
