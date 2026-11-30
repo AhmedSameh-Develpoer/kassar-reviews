@@ -36,6 +36,8 @@ jobs:
       - name: Pull channel data
         continue-on-error: true
         run: node scripts/update-youtube.mjs
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
 
       # GitHub pauses schedules after 60 days without commits; the stats
       # change almost every hour, and a keep-alive commit covers the rest.
