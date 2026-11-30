@@ -1,5 +1,5 @@
 // Video grid: reads data/videos.json (refreshed every hour by the GitHub
-// workflow) and sorts it by newest, most viewed or most engagement.
+// workflow) and sorts it by newest, most viewed or most engagement (likes first, then comments).
 (() => {
   const grid = document.getElementById("yt-cards");
   const more = document.getElementById("yt-more");
@@ -8,7 +8,6 @@
   if (!grid) return;
 
   const PAGE = 12;
-  const MIN_VIEWS_FOR_ENGAGEMENT = 1000; // a few views with one like would top the list otherwise
   const GENERIC = /^(explore|اكسبلور|اكسبلوور|fyp|foryou|viral|trending|shorts|reels|kuwait|الكويت|q8|kw|explorepage|ترند|كويت|food|kuwaitfood|contentmaker|التغطيه)$/i;
   const compact = new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 });
   const dateFmt = new Intl.DateTimeFormat("ar-u-nu-latn", { day: "numeric", month: "long", year: "numeric" });
@@ -28,16 +27,14 @@
   const sorted = () => {
     const list = [...videos];
     if (sort === "views") return list.sort((a, b) => b.views - a.views);
-    if (sort === "eng") {
-      const ok = list.filter((v) => v.views >= MIN_VIEWS_FOR_ENGAGEMENT).sort((a, b) => b.engagement - a.engagement);
-      return ok.concat(list.filter((v) => v.views < MIN_VIEWS_FOR_ENGAGEMENT).sort((a, b) => b.engagement - a.engagement));
-    }
+    // Most engagement = most likes, then most comments.
+    if (sort === "eng") return list.sort((a, b) => b.likes - a.likes || b.comments - a.comments);
     return list.sort((a, b) => new Date(b.date) - new Date(a.date));
   };
 
   const tagFor = (v) => {
     if (sort === "views") return `<span class="tag">${compact.format(v.views)} مشاهدة</span>`;
-    if (sort === "eng") return `<span class="tag y">تفاعل ${v.engagement}%</span>`;
+    if (sort === "eng") return `<span class="tag y">${compact.format(v.likes)} لايك</span>`;
     return Date.now() - new Date(v.date) < 7 * 864e5 ? `<span class="tag">جديد</span>` : "";
   };
 
