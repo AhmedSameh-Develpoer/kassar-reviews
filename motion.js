@@ -54,6 +54,7 @@
   gsap.from(".reels .head > *", { y: 40, autoAlpha: 0, stagger: 0.12, scrollTrigger: reveal(".reels") });
   gsap.from(".reels .filters button", { y: 20, autoAlpha: 0, stagger: 0.07, duration: 0.6, scrollTrigger: reveal(".reels .filters") });
   gsap.from("#yt-flow", { y: 90, scale: 0.92, autoAlpha: 0, duration: 1.1, ease: "expo.out", scrollTrigger: reveal("#yt-flow", "top 88%") });
+  gsap.from(".reels .arrow", { scale: 0, duration: 0.6, ease: "back.out(2.5)", delay: 0.4, clearProps: "transform", scrollTrigger: reveal("#yt-flow", "top 88%") });
   gsap.from(".reels .ctrl, .reels .count", { y: 20, autoAlpha: 0, stagger: 0.1, scrollTrigger: reveal(".reels .ctrl", "top 95%") });
 
   // ---------- about (newspaper) ----------

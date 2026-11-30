@@ -85,7 +85,7 @@ img{display:block;max-width:100%}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
 .filters button{font:inherit;cursor:pointer;background:transparent;color:var(--ink);border:2px solid var(--ink);padding:6px 16px;border-radius:99px;font-weight:700;font-size:.9rem}
 .filters button.on{background:var(--ink);color:var(--yellow)}
-.filters button:focus-visible,.ctrl > button:focus-visible,.slide .play:focus-visible,.flow:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.filters button:focus-visible,.slide .play:focus-visible,.flow:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 .head .sub{margin:14px 0 0;color:var(--muted);font-size:.92rem}
 
 /* videos: coverflow, the middle one big, 3 smaller on each side */
@@ -111,8 +111,13 @@ img{display:block;max-width:100%}
 .slide .play:hover{transform:scale(1.08)}
 .slide:not(.on) .play{opacity:0;transform:scale(.5);pointer-events:none}
 .ctrl{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:6px}
-.ctrl > button{width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);background:transparent;color:var(--ink);font-size:1.3rem;cursor:pointer;transition:.2s}
-.ctrl > button:hover{background:var(--ink);color:var(--yellow)}
+/* arrows sit right beside the big video; RTL: the next one comes from the left */
+.stage{position:relative}
+.arrow{position:absolute;z-index:30;top:calc(320px - 30px);width:60px;height:60px;border-radius:50%;border:3px solid var(--ink);background:var(--yellow);color:var(--ink);font:700 1.5rem/1 "Readex Pro";cursor:pointer;box-shadow:0 10px 24px rgb(60 25 5 / .3);transition:background-color .2s,color .2s,scale .2s}
+.arrow:hover{background:var(--ink);color:var(--yellow);scale:1.08}
+.arrow:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.arrow.prev{left:calc(50% + 170px + 22px)}
+.arrow.next{right:calc(50% + 170px + 22px)}
 .prog{width:min(360px,60vw);height:6px;border-radius:6px;background:#d9ccbc;overflow:hidden}
 .prog i{display:block;height:100%;width:0;background:var(--orange);border-radius:6px;transition:width .45s}
 .count{text-align:center;color:var(--muted);font-weight:600;font-size:.88rem;margin-top:10px}
@@ -238,7 +243,9 @@ img{display:block;max-width:100%}
   .slide.on{border-width:6px}
   .slide .v{font-size:1.9rem}
   .slide .t{font-size:1.2rem}
-  .ctrl > button{display:none}
+  .arrow{top:calc(250px - 23px);width:46px;height:46px;font-size:1.15rem;border-width:2px}
+  .arrow.prev{left:auto;right:4px}
+  .arrow.next{right:auto;left:4px}
   .about .cols,.band .in{grid-template-columns:1fr}
   .stamp{top:-14px;left:-6px;width:84px;height:84px;font-size:.7rem}
   .clip-wall{grid-template-columns:1fr}
@@ -301,12 +308,12 @@ img{display:block;max-width:100%}
       <button type="button" data-sort="views" aria-pressed="false">الأكثر مشاهدة</button>
       <button type="button" data-sort="eng" aria-pressed="false">الأكثر تفاعل</button>
     </div>
-    <div class="flow" id="yt-flow" tabindex="0" aria-roledescription="carousel" aria-label="فيديوهات القناة"></div>
-    <div class="ctrl">
-      <button type="button" id="yt-prev" aria-label="السابق">→</button>
-      <div class="prog" aria-hidden="true"><i id="yt-prog"></i></div>
-      <button type="button" id="yt-next" aria-label="التالي">←</button>
+    <div class="stage">
+      <div class="flow" id="yt-flow" tabindex="0" aria-roledescription="carousel" aria-label="فيديوهات القناة"></div>
+      <button type="button" class="arrow prev" id="yt-prev" aria-label="الفيديو السابق">→</button>
+      <button type="button" class="arrow next" id="yt-next" aria-label="الفيديو التالي">←</button>
     </div>
+    <div class="ctrl"><div class="prog" aria-hidden="true"><i id="yt-prog"></i></div></div>
     <div class="count" id="yt-count" aria-live="polite"></div>
   </div>
 </section>
@@ -381,7 +388,7 @@ img{display:block;max-width:100%}
 
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
-<script src="app.js?v=12010125" defer></script>
-<script src="motion.js?v=12010125" defer></script>
+<script src="app.js?v=12010137" defer></script>
+<script src="motion.js?v=12010137" defer></script>
 </body>
 </html>
