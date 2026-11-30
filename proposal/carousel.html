@@ -91,7 +91,7 @@ body{background:var(--cream);color:var(--ink);font:400 16px/1.6 "Readex Pro",Tah
 // smaller. Only the 9 around the middle are in the page, so 200+ videos stay light.
 const fmt = new Intl.NumberFormat("en",{notation:"compact",maximumFractionDigits:1});
 const GEN=/^(explore|اكسبلور|fyp|viral|trending|shorts|kuwait|الكويت|كويت|food|kuwaitfood|contentmaker|التغطيه|explorepage|ترند)$/i;
-const name=v=>{const p=v.title.replace(/#S+/g,"").trim();if(p.replace(/[^p{L}p{N}]/gu,"").length>=3)return p;return (v.title.match(/#[^s#]+/g)||[]).map(t=>t.slice(1).replace(/_/g," ")).filter(t=>!GEN.test(t)).slice(0,2).join(" · ")||"فيديو من الكويت"};
+const name=v=>{const p=v.title.replace(/#\S+/g,"").trim();if(p.replace(/[^\p{L}\p{N}]/gu,"").length>=3)return p;return (v.title.match(/#[^\s#]+/g)||[]).map(t=>t.slice(1).replace(/_/g," ")).filter(t=>!GEN.test(t)).slice(0,2).join(" · ")||"فيديو من الكويت"};
 const lists={new:l=>[...l].sort((a,b)=>new Date(b.date)-new Date(a.date)),views:l=>[...l].sort((a,b)=>b.views-a.views),eng:l=>[...l].sort((a,b)=>b.likes-a.likes||b.comments-a.comments)};
 const params=new URLSearchParams(location.search);
 const flow=document.getElementById("flow");
