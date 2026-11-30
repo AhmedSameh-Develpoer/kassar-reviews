@@ -244,6 +244,14 @@ img{display:block;max-width:100%}
   .clip-wall{grid-template-columns:1fr}
   .clip:nth-child(2){margin-top:0}
 }
+/* 7 · footer credit */
+.credit{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:1240px;margin:0 auto;padding:26px 32px;color:#bdb3a7;font-size:.95rem}
+.credit p{margin:0}
+.credit b{color:var(--cream);font-weight:700}
+.credit a{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--yellow);color:var(--yellow);padding:9px 20px;border-radius:99px;text-decoration:none;font-weight:700;transition:translate .25s,background-color .25s,color .25s}
+.credit a:hover{background:var(--yellow);color:var(--ink);translate:0 -2px}
+@media (max-width:760px){.credit{justify-content:center;text-align:center;padding:24px 16px}}
+
 /* motion.js reveals the hero; hidden only until it starts (3s fallback in <head>) */
 .anim .hero > .name,.anim .hero .visual,.anim .hero-in,.anim .bar,.anim .ticker{visibility:hidden}
 /* hover lift uses `translate`, not `transform`, so it never fights the GSAP intro */
@@ -365,6 +373,11 @@ img{display:block;max-width:100%}
     </div>
   </div>
 </section>
+
+<footer class="credit" dir="ltr">
+  <p>Developed by <b>Ahmed Sameh</b></p>
+  <a href="mailto:ahmedsameh2465@gmail.com?subject=Website%20inquiry" aria-label="Email Ahmed Sameh">Contact ✉</a>
+</footer>
 
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
