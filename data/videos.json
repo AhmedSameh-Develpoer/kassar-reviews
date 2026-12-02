@@ -1,9 +1,9 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2026-12-01T11:44:27.251Z",
+ "updated": "2026-12-02T10:45:48.493Z",
  "count": 207,
  "totals": {
-  "views": 520559,
+  "views": 520596,
   "likes": 8361
  },
  "videos": [
@@ -122,10 +122,10 @@
    "date": "2026-11-19T04:08:57+00:00",
    "seconds": 160,
    "short": true,
-   "views": 1121,
+   "views": 1127,
    "likes": 17,
    "comments": 0,
-   "engagement": 1.52
+   "engagement": 1.51
   },
   {
    "id": "XB-B8prVxes",
@@ -146,7 +146,7 @@
    "date": "2026-11-19T04:07:06+00:00",
    "seconds": 50,
    "short": true,
-   "views": 6329,
+   "views": 6347,
    "likes": 57,
    "comments": 2,
    "engagement": 0.93
@@ -1142,10 +1142,10 @@
    "date": "2025-05-09T01:34:28-07:00",
    "seconds": 220,
    "short": false,
-   "views": 359,
+   "views": 371,
    "likes": 9,
    "comments": 2,
-   "engagement": 3.06
+   "engagement": 2.96
   },
   {
    "id": "dJYChDVhnJ8",
@@ -1718,10 +1718,10 @@
    "date": "2025-02-05T11:37:00-08:00",
    "seconds": 72,
    "short": true,
-   "views": 840,
+   "views": 841,
    "likes": 51,
    "comments": 0,
-   "engagement": 6.07
+   "engagement": 6.06
   },
   {
    "id": "OGHvB-aX__8",
