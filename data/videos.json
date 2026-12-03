@@ -1,10 +1,10 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2026-12-02T10:45:48.493Z",
+ "updated": "2026-12-03T13:18:35.639Z",
  "count": 207,
  "totals": {
-  "views": 520596,
-  "likes": 8361
+  "views": 521083,
+  "likes": 8363
  },
  "videos": [
   {
@@ -14,7 +14,7 @@
    "date": "2026-11-27T11:03:18+00:00",
    "seconds": 38,
    "short": true,
-   "views": 925,
+   "views": 927,
    "likes": 4,
    "comments": 1,
    "engagement": 0.54
@@ -26,7 +26,7 @@
    "date": "2026-11-27T03:04:39+00:00",
    "seconds": 39,
    "short": true,
-   "views": 920,
+   "views": 922,
    "likes": 4,
    "comments": 0,
    "engagement": 0.43
@@ -62,7 +62,7 @@
    "date": "2026-11-19T04:13:01+00:00",
    "seconds": 22,
    "short": true,
-   "views": 106,
+   "views": 107,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -74,10 +74,10 @@
    "date": "2026-11-19T04:12:44+00:00",
    "seconds": 75,
    "short": true,
-   "views": 83,
+   "views": 84,
    "likes": 2,
    "comments": 1,
-   "engagement": 3.61
+   "engagement": 3.57
   },
   {
    "id": "kpDejmNbktI",
@@ -86,7 +86,7 @@
    "date": "2026-11-19T04:12:05+00:00",
    "seconds": 57,
    "short": true,
-   "views": 1354,
+   "views": 1357,
    "likes": 7,
    "comments": 2,
    "engagement": 0.66
@@ -98,7 +98,7 @@
    "date": "2026-11-19T04:11:13+00:00",
    "seconds": 33,
    "short": true,
-   "views": 1336,
+   "views": 1337,
    "likes": 7,
    "comments": 0,
    "engagement": 0.52
@@ -110,7 +110,7 @@
    "date": "2026-11-19T04:09:56+00:00",
    "seconds": 54,
    "short": true,
-   "views": 1279,
+   "views": 1280,
    "likes": 7,
    "comments": 0,
    "engagement": 0.55
@@ -122,10 +122,10 @@
    "date": "2026-11-19T04:08:57+00:00",
    "seconds": 160,
    "short": true,
-   "views": 1127,
+   "views": 1130,
    "likes": 17,
    "comments": 0,
-   "engagement": 1.51
+   "engagement": 1.5
   },
   {
    "id": "XB-B8prVxes",
@@ -134,7 +134,7 @@
    "date": "2026-11-19T04:07:28+00:00",
    "seconds": 28,
    "short": true,
-   "views": 1719,
+   "views": 1720,
    "likes": 6,
    "comments": 0,
    "engagement": 0.35
@@ -146,10 +146,10 @@
    "date": "2026-11-19T04:07:06+00:00",
    "seconds": 50,
    "short": true,
-   "views": 6347,
-   "likes": 57,
+   "views": 6696,
+   "likes": 59,
    "comments": 2,
-   "engagement": 0.93
+   "engagement": 0.91
   },
   {
    "id": "Tdt5nIdvNxc",
@@ -158,10 +158,10 @@
    "date": "2026-11-19T04:06:29+00:00",
    "seconds": 74,
    "short": true,
-   "views": 527,
+   "views": 530,
    "likes": 5,
    "comments": 0,
-   "engagement": 0.95
+   "engagement": 0.94
   },
   {
    "id": "p2CQKBCFi0M",
@@ -170,10 +170,10 @@
    "date": "2026-11-19T04:05:47+00:00",
    "seconds": 16,
    "short": true,
-   "views": 1904,
+   "views": 1916,
    "likes": 12,
    "comments": 2,
-   "engagement": 0.74
+   "engagement": 0.73
   },
   {
    "id": "C7m7N3z7HQc",
@@ -182,7 +182,7 @@
    "date": "2026-11-19T04:05:23+00:00",
    "seconds": 66,
    "short": true,
-   "views": 1098,
+   "views": 1100,
    "likes": 7,
    "comments": 0,
    "engagement": 0.64
@@ -542,10 +542,10 @@
    "date": "2025-11-11T11:20:46-08:00",
    "seconds": 65,
    "short": true,
-   "views": 1200,
+   "views": 1300,
    "likes": 27,
    "comments": 0,
-   "engagement": 2.25
+   "engagement": 2.08
   },
   {
    "id": "sDw2MFWSAM0",
@@ -698,10 +698,10 @@
    "date": "2025-09-06T04:58:40-07:00",
    "seconds": 13,
    "short": true,
-   "views": 685,
+   "views": 687,
    "likes": 6,
    "comments": 0,
-   "engagement": 0.88
+   "engagement": 0.87
   },
   {
    "id": "cirX2kFo-Do",
@@ -1718,10 +1718,10 @@
    "date": "2025-02-05T11:37:00-08:00",
    "seconds": 72,
    "short": true,
-   "views": 841,
+   "views": 845,
    "likes": 51,
    "comments": 0,
-   "engagement": 6.06
+   "engagement": 6.04
   },
   {
    "id": "OGHvB-aX__8",
