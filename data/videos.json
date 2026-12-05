@@ -1,9 +1,9 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2026-12-05T08:58:06.806Z",
+ "updated": "2026-12-05T17:54:58.066Z",
  "count": 207,
  "totals": {
-  "views": 520073,
+  "views": 521079,
   "likes": 8363
  },
  "videos": [
@@ -23,13 +23,13 @@
    "id": "t6sj1xh1jwU",
    "title": "#كويت  #marinamall #مرينا_مول #فولو #لايك_اشتراك",
    "description": "",
-   "date": "2026-11-26T19:04:39-08:00",
+   "date": "2026-11-27T03:04:39+00:00",
    "seconds": 39,
    "short": true,
-   "views": null,
+   "views": 937,
    "likes": 4,
    "comments": 0,
-   "engagement": 0
+   "engagement": 0.43
   },
   {
    "id": "yMYmTS0zF8g",
@@ -47,10 +47,10 @@
    "id": "2Pj719zg_IQ",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-18T20:13:51-08:00",
+   "date": "2026-11-19T04:13:51+00:00",
    "seconds": 12,
    "short": true,
-   "views": null,
+   "views": 65,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -122,7 +122,7 @@
    "date": "2026-11-19T04:08:57+00:00",
    "seconds": 160,
    "short": true,
-   "views": 1132,
+   "views": 1133,
    "likes": 16,
    "comments": 0,
    "engagement": 1.41
@@ -146,10 +146,10 @@
    "date": "2026-11-19T04:07:06+00:00",
    "seconds": 50,
    "short": true,
-   "views": 6666,
+   "views": 6669,
    "likes": 59,
    "comments": 2,
-   "engagement": 0.92
+   "engagement": 0.91
   },
   {
    "id": "Tdt5nIdvNxc",
