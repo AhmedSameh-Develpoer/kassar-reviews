@@ -1,9 +1,9 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2026-12-05T00:53:21.066Z",
+ "updated": "2026-12-05T08:58:06.806Z",
  "count": 207,
  "totals": {
-  "views": 520138,
+  "views": 520073,
   "likes": 8363
  },
  "videos": [
@@ -47,10 +47,10 @@
    "id": "2Pj719zg_IQ",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-19T04:13:51+00:00",
+   "date": "2026-11-18T20:13:51-08:00",
    "seconds": 12,
    "short": true,
-   "views": 65,
+   "views": null,
    "likes": 0,
    "comments": 0,
    "engagement": 0
