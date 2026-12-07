@@ -1,9 +1,9 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2026-12-07T07:55:22.498Z",
+ "updated": "2026-12-07T21:47:27.172Z",
  "count": 207,
  "totals": {
-  "views": 520132,
+  "views": 521121,
   "likes": 8363
  },
  "videos": [
@@ -11,13 +11,13 @@
    "id": "MWL4Mofoz4s",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-27T03:03:18-08:00",
+   "date": "2026-11-27T11:03:18+00:00",
    "seconds": 38,
    "short": true,
-   "views": null,
+   "views": 928,
    "likes": 4,
    "comments": 0,
-   "engagement": 0
+   "engagement": 0.43
   },
   {
    "id": "t6sj1xh1jwU",
@@ -35,10 +35,10 @@
    "id": "yMYmTS0zF8g",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-18T20:17:18-08:00",
+   "date": "2026-11-19T04:17:18+00:00",
    "seconds": 71,
    "short": true,
-   "views": null,
+   "views": 56,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -50,7 +50,7 @@
    "date": "2026-11-19T04:13:51+00:00",
    "seconds": 12,
    "short": true,
-   "views": 66,
+   "views": 67,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -86,7 +86,7 @@
    "date": "2026-11-19T04:12:05+00:00",
    "seconds": 57,
    "short": true,
-   "views": 1358,
+   "views": 1359,
    "likes": 7,
    "comments": 2,
    "engagement": 0.66
@@ -146,7 +146,7 @@
    "date": "2026-11-19T04:07:06+00:00",
    "seconds": 50,
    "short": true,
-   "views": 6678,
+   "views": 6680,
    "likes": 59,
    "comments": 2,
    "engagement": 0.91
@@ -1970,7 +1970,7 @@
    "date": "2024-12-25T13:12:22-08:00",
    "seconds": 79,
    "short": true,
-   "views": 916,
+   "views": 917,
    "likes": 68,
    "comments": 0,
    "engagement": 7.42
