@@ -1,9 +1,9 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2026-12-08T20:19:38.285Z",
+ "updated": "2026-12-09T05:38:36.781Z",
  "count": 207,
  "totals": {
-  "views": 521231,
+  "views": 518840,
   "likes": 8363
  },
  "videos": [
@@ -11,13 +11,13 @@
    "id": "MWL4Mofoz4s",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-27T11:03:18+00:00",
+   "date": "2026-11-27T03:03:18-08:00",
    "seconds": 38,
    "short": true,
-   "views": 928,
+   "views": null,
    "likes": 4,
    "comments": 0,
-   "engagement": 0.43
+   "engagement": 0
   },
   {
    "id": "t6sj1xh1jwU",
@@ -59,10 +59,10 @@
    "id": "7iSGWeAniYs",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-19T04:13:01+00:00",
+   "date": "2026-11-18T20:13:01-08:00",
    "seconds": 22,
    "short": true,
-   "views": 108,
+   "views": null,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -83,13 +83,13 @@
    "id": "kpDejmNbktI",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-19T04:12:05+00:00",
+   "date": "2026-11-18T20:12:05-08:00",
    "seconds": 57,
    "short": true,
-   "views": 1359,
+   "views": null,
    "likes": 7,
-   "comments": 2,
-   "engagement": 0.66
+   "comments": 0,
+   "engagement": 0
   },
   {
    "id": "IowNgSN-ipE",
@@ -122,7 +122,7 @@
    "date": "2026-11-19T04:08:57+00:00",
    "seconds": 160,
    "short": true,
-   "views": 1144,
+   "views": 1143,
    "likes": 16,
    "comments": 0,
    "engagement": 1.4
@@ -146,7 +146,7 @@
    "date": "2026-11-19T04:07:06+00:00",
    "seconds": 50,
    "short": true,
-   "views": 6684,
+   "views": 6686,
    "likes": 59,
    "comments": 2,
    "engagement": 0.91
@@ -170,7 +170,7 @@
    "date": "2026-11-19T04:05:47+00:00",
    "seconds": 16,
    "short": true,
-   "views": 1924,
+   "views": 1926,
    "likes": 13,
    "comments": 2,
    "engagement": 0.78
@@ -2162,10 +2162,10 @@
    "date": "2024-11-21T00:29:31-08:00",
    "seconds": 56,
    "short": true,
-   "views": 456,
+   "views": 457,
    "likes": 15,
    "comments": 0,
-   "engagement": 3.29
+   "engagement": 3.28
   },
   {
    "id": "qqTuH6HbTQM",
