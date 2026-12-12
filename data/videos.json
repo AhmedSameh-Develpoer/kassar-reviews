@@ -1,9 +1,9 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2026-12-11T20:45:18.590Z",
+ "updated": "2026-12-12T11:00:30.531Z",
  "count": 207,
  "totals": {
-  "views": 521260,
+  "views": 519845,
   "likes": 8363
  },
  "videos": [
@@ -35,10 +35,10 @@
    "id": "yMYmTS0zF8g",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-19T04:17:18+00:00",
+   "date": "2026-11-18T20:17:18-08:00",
    "seconds": 71,
    "short": true,
-   "views": 56,
+   "views": null,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -83,13 +83,13 @@
    "id": "kpDejmNbktI",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-19T04:12:05+00:00",
+   "date": "2026-11-18T20:12:05-08:00",
    "seconds": 57,
    "short": true,
-   "views": 1359,
+   "views": null,
    "likes": 7,
    "comments": 0,
-   "engagement": 0.52
+   "engagement": 0
   },
   {
    "id": "IowNgSN-ipE",
