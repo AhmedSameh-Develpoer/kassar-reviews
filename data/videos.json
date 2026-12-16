@@ -1,9 +1,9 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2026-12-15T04:59:06.596Z",
+ "updated": "2026-12-16T01:04:25.547Z",
  "count": 207,
  "totals": {
-  "views": 519353,
+  "views": 521287,
   "likes": 8363
  },
  "videos": [
@@ -11,34 +11,34 @@
    "id": "MWL4Mofoz4s",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-27T03:03:18-08:00",
+   "date": "2026-11-27T11:03:18+00:00",
    "seconds": 38,
    "short": true,
-   "views": null,
+   "views": 928,
    "likes": 4,
    "comments": 0,
-   "engagement": 0
+   "engagement": 0.43
   },
   {
    "id": "t6sj1xh1jwU",
    "title": "#كويت  #marinamall #مرينا_مول #فولو #لايك_اشتراك",
    "description": "",
-   "date": "2026-11-26T19:04:39-08:00",
+   "date": "2026-11-27T03:04:39+00:00",
    "seconds": 39,
    "short": true,
-   "views": null,
+   "views": 938,
    "likes": 4,
    "comments": 0,
-   "engagement": 0
+   "engagement": 0.43
   },
   {
    "id": "yMYmTS0zF8g",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-18T20:17:18-08:00",
+   "date": "2026-11-19T04:17:18+00:00",
    "seconds": 71,
    "short": true,
-   "views": null,
+   "views": 56,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -122,10 +122,10 @@
    "date": "2026-11-19T04:08:57+00:00",
    "seconds": 160,
    "short": true,
-   "views": 1157,
+   "views": 1164,
    "likes": 16,
    "comments": 0,
-   "engagement": 1.38
+   "engagement": 1.37
   },
   {
    "id": "XB-B8prVxes",
@@ -146,7 +146,7 @@
    "date": "2026-11-19T04:07:06+00:00",
    "seconds": 50,
    "short": true,
-   "views": 6695,
+   "views": 6697,
    "likes": 59,
    "comments": 2,
    "engagement": 0.91
@@ -1142,10 +1142,10 @@
    "date": "2025-05-09T01:34:28-07:00",
    "seconds": 220,
    "short": false,
-   "views": 375,
+   "views": 377,
    "likes": 9,
    "comments": 2,
-   "engagement": 2.93
+   "engagement": 2.92
   },
   {
    "id": "dJYChDVhnJ8",
@@ -1970,10 +1970,10 @@
    "date": "2024-12-25T13:12:22-08:00",
    "seconds": 79,
    "short": true,
-   "views": 917,
+   "views": 918,
    "likes": 68,
    "comments": 0,
-   "engagement": 7.42
+   "engagement": 7.41
   },
   {
    "id": "IS3zFrZRYJ0",
