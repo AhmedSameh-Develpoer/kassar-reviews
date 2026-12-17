@@ -1,9 +1,9 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2026-12-16T21:41:50.568Z",
+ "updated": "2026-12-17T02:18:47.292Z",
  "count": 207,
  "totals": {
-  "views": 513889,
+  "views": 525422,
   "likes": 8358
  },
  "videos": [
@@ -11,7 +11,7 @@
    "id": "MWL4Mofoz4s",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-27T03:03:18-08:00",
+   "date": "2026-11-27T11:03:18+00:00",
    "seconds": 38,
    "short": true,
    "views": 928,
@@ -23,7 +23,7 @@
    "id": "t6sj1xh1jwU",
    "title": "#كويت  #marinamall #مرينا_مول #فولو #لايك_اشتراك",
    "description": "",
-   "date": "2026-11-26T19:04:39-08:00",
+   "date": "2026-11-27T03:04:39+00:00",
    "seconds": 39,
    "short": true,
    "views": 938,
@@ -35,10 +35,10 @@
    "id": "yMYmTS0zF8g",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-18T20:17:18-08:00",
+   "date": "2026-11-19T04:17:18+00:00",
    "seconds": 71,
    "short": true,
-   "views": 56,
+   "views": 58,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -47,10 +47,10 @@
    "id": "2Pj719zg_IQ",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-18T20:13:51-08:00",
+   "date": "2026-11-19T04:13:51+00:00",
    "seconds": 12,
    "short": true,
-   "views": 67,
+   "views": 71,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -59,7 +59,7 @@
    "id": "7iSGWeAniYs",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-18T20:13:01-08:00",
+   "date": "2026-11-19T04:13:01+00:00",
    "seconds": 22,
    "short": true,
    "views": 108,
@@ -71,7 +71,7 @@
    "id": "DuDhsFagbqo",
    "title": "#كويت #أوفر",
    "description": "",
-   "date": "2026-11-18T20:12:44-08:00",
+   "date": "2026-11-19T04:12:44+00:00",
    "seconds": 75,
    "short": true,
    "views": 85,
@@ -83,7 +83,7 @@
    "id": "kpDejmNbktI",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-18T20:12:05-08:00",
+   "date": "2026-11-19T04:12:05+00:00",
    "seconds": 57,
    "short": true,
    "views": 1359,
@@ -98,16 +98,16 @@
    "date": "2026-11-18T20:11:13-08:00",
    "seconds": 33,
    "short": true,
-   "views": 1338,
+   "views": null,
    "likes": 7,
    "comments": 0,
-   "engagement": 0.52
+   "engagement": 0
   },
   {
    "id": "ZO5X-XYBke8",
    "title": "#كويت #أوفر",
    "description": "",
-   "date": "2026-11-18T20:09:56-08:00",
+   "date": "2026-11-19T04:09:56+00:00",
    "seconds": 54,
    "short": true,
    "views": 1285,
@@ -119,7 +119,7 @@
    "id": "Aq66GZf9_MM",
    "title": "#كويت #أوفر",
    "description": "",
-   "date": "2026-11-18T20:08:57-08:00",
+   "date": "2026-11-19T04:08:57+00:00",
    "seconds": 160,
    "short": true,
    "views": 1165,
@@ -131,7 +131,7 @@
    "id": "XB-B8prVxes",
    "title": "#كويت #أوفر",
    "description": "",
-   "date": "2026-11-18T20:07:28-08:00",
+   "date": "2026-11-19T04:07:28+00:00",
    "seconds": 28,
    "short": true,
    "views": 1720,
@@ -143,7 +143,7 @@
    "id": "oD5Zm8oGmOM",
    "title": "#كويت #أوفر",
    "description": "",
-   "date": "2026-11-18T20:07:06-08:00",
+   "date": "2026-11-19T04:07:06+00:00",
    "seconds": 50,
    "short": true,
    "views": 6698,
@@ -155,7 +155,7 @@
    "id": "Tdt5nIdvNxc",
    "title": "#كويت #أوفر",
    "description": "",
-   "date": "2026-11-18T20:06:29-08:00",
+   "date": "2026-11-19T04:06:29+00:00",
    "seconds": 74,
    "short": true,
    "views": 530,
@@ -167,7 +167,7 @@
    "id": "p2CQKBCFi0M",
    "title": "#كويت",
    "description": "",
-   "date": "2026-11-18T20:05:47-08:00",
+   "date": "2026-11-19T04:05:47+00:00",
    "seconds": 16,
    "short": true,
    "views": 1927,
@@ -179,7 +179,7 @@
    "id": "C7m7N3z7HQc",
    "title": "عروض قويه #أوفر #كويت",
    "description": "",
-   "date": "2026-11-18T20:05:23-08:00",
+   "date": "2026-11-19T04:05:23+00:00",
    "seconds": 66,
    "short": true,
    "views": 1102,
@@ -206,10 +206,10 @@
    "date": "2026-09-17T04:57:47-07:00",
    "seconds": 59,
    "short": true,
-   "views": null,
+   "views": 1000,
    "likes": 4,
    "comments": 0,
-   "engagement": 0
+   "engagement": 0.4
   },
   {
    "id": "VF4TYpk2wZg",
@@ -458,10 +458,10 @@
    "date": "2026-01-19T23:58:59-08:00",
    "seconds": 141,
    "short": true,
-   "views": null,
+   "views": 54,
    "likes": 2,
    "comments": 0,
-   "engagement": 0
+   "engagement": 3.7
   },
   {
    "id": "3g-6jj7DjTo",
@@ -494,7 +494,7 @@
    "date": "2025-12-15T15:37:14-08:00",
    "seconds": 45,
    "short": true,
-   "views": 2299,
+   "views": 2300,
    "likes": 14,
    "comments": 0,
    "engagement": 0.61
@@ -602,10 +602,10 @@
    "date": "2025-10-17T18:25:04-07:00",
    "seconds": 70,
    "short": true,
-   "views": null,
+   "views": 1300,
    "likes": 10,
    "comments": 0,
-   "engagement": 0
+   "engagement": 0.77
   },
   {
    "id": "dhK_eGFcOpc",
@@ -614,10 +614,10 @@
    "date": "2025-09-18T03:45:47-07:00",
    "seconds": 18,
    "short": true,
-   "views": null,
+   "views": 1300,
    "likes": 9,
    "comments": 0,
-   "engagement": 0
+   "engagement": 0.69
   },
   {
    "id": "y1FtBFZJMuk",
@@ -758,10 +758,10 @@
    "date": "2025-08-16T04:54:25-07:00",
    "seconds": 61,
    "short": true,
-   "views": null,
+   "views": 804,
    "likes": 6,
    "comments": 0,
-   "engagement": 0
+   "engagement": 0.75
   },
   {
    "id": "d1vL2ZyCB_g",
@@ -914,10 +914,10 @@
    "date": "2025-07-31T00:06:20-07:00",
    "seconds": 37,
    "short": true,
-   "views": null,
+   "views": 1400,
    "likes": 9,
    "comments": 0,
-   "engagement": 0
+   "engagement": 0.64
   },
   {
    "id": "vtIwah121og",
@@ -1214,10 +1214,10 @@
    "date": "2025-04-27T13:22:59-07:00",
    "seconds": 96,
    "short": true,
-   "views": null,
+   "views": 1800,
    "likes": 91,
    "comments": 0,
-   "engagement": 0
+   "engagement": 5.06
   },
   {
    "id": "IFnvqXAD7gA",
@@ -1466,10 +1466,10 @@
    "date": "2025-03-21T15:09:43-07:00",
    "seconds": 74,
    "short": true,
-   "views": null,
+   "views": 108,
    "likes": 69,
    "comments": 0,
-   "engagement": 0
+   "engagement": 63.89
   },
   {
    "id": "fL52mjVmA4Q",
@@ -1610,10 +1610,10 @@
    "date": "2025-02-19T01:24:51-08:00",
    "seconds": 89,
    "short": true,
-   "views": null,
+   "views": 684,
    "likes": 49,
    "comments": 0,
-   "engagement": 0
+   "engagement": 7.16
   },
   {
    "id": "7Z96uiUvaAc",
@@ -1634,10 +1634,10 @@
    "date": "2025-02-17T08:54:36-08:00",
    "seconds": 46,
    "short": true,
-   "views": null,
+   "views": 1300,
    "likes": 60,
    "comments": 0,
-   "engagement": 0
+   "engagement": 4.62
   },
   {
    "id": "khIjb2lEPHk",
@@ -1706,10 +1706,10 @@
    "date": "2025-02-06T00:11:44-08:00",
    "seconds": 50,
    "short": true,
-   "views": null,
+   "views": 464,
    "likes": 44,
    "comments": 0,
-   "engagement": 0
+   "engagement": 9.48
   },
   {
    "id": "tX-6Dbi_FcQ",
@@ -1742,10 +1742,10 @@
    "date": "2025-02-02T10:13:27-08:00",
    "seconds": 57,
    "short": true,
-   "views": null,
+   "views": 1300,
    "likes": 45,
    "comments": 0,
-   "engagement": 0
+   "engagement": 3.46
   },
   {
    "id": "qGC_gzm_rFA",
@@ -2006,10 +2006,10 @@
    "date": "2024-12-21T07:02:39-08:00",
    "seconds": 15,
    "short": true,
-   "views": null,
+   "views": 807,
    "likes": 50,
    "comments": 0,
-   "engagement": 0
+   "engagement": 6.2
   },
   {
    "id": "vGkj_rAq0Fw",
@@ -2402,10 +2402,10 @@
    "date": "2024-10-16T14:26:04-07:00",
    "seconds": 40,
    "short": true,
-   "views": null,
+   "views": 543,
    "likes": 13,
    "comments": 0,
-   "engagement": 0
+   "engagement": 2.39
   },
   {
    "id": "n8p0MIrUgrs",
