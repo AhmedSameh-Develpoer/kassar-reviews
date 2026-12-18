@@ -1,9 +1,9 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2026-12-18T08:06:16.216Z",
+ "updated": "2026-12-18T14:58:57.196Z",
  "count": 207,
  "totals": {
-  "views": 526765,
+  "views": 526777,
   "likes": 8358
  },
  "videos": [
@@ -26,7 +26,7 @@
    "date": "2026-11-27T03:04:39+00:00",
    "seconds": 39,
    "short": true,
-   "views": 938,
+   "views": 939,
    "likes": 4,
    "comments": 0,
    "engagement": 0.43
@@ -38,7 +38,7 @@
    "date": "2026-11-19T04:17:18+00:00",
    "seconds": 71,
    "short": true,
-   "views": 58,
+   "views": 59,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -50,7 +50,7 @@
    "date": "2026-11-19T04:13:51+00:00",
    "seconds": 12,
    "short": true,
-   "views": 71,
+   "views": 72,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -62,7 +62,7 @@
    "date": "2026-11-19T04:13:01+00:00",
    "seconds": 22,
    "short": true,
-   "views": 108,
+   "views": 109,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -74,10 +74,10 @@
    "date": "2026-11-19T04:12:44+00:00",
    "seconds": 75,
    "short": true,
-   "views": 85,
+   "views": 86,
    "likes": 2,
    "comments": 1,
-   "engagement": 3.53
+   "engagement": 3.49
   },
   {
    "id": "kpDejmNbktI",
@@ -86,7 +86,7 @@
    "date": "2026-11-19T04:12:05+00:00",
    "seconds": 57,
    "short": true,
-   "views": 1359,
+   "views": 1360,
    "likes": 7,
    "comments": 2,
    "engagement": 0.66
@@ -98,7 +98,7 @@
    "date": "2026-11-19T04:11:13+00:00",
    "seconds": 33,
    "short": true,
-   "views": 1338,
+   "views": 1339,
    "likes": 7,
    "comments": 0,
    "engagement": 0.52
@@ -110,7 +110,7 @@
    "date": "2026-11-19T04:09:56+00:00",
    "seconds": 54,
    "short": true,
-   "views": 1285,
+   "views": 1286,
    "likes": 7,
    "comments": 0,
    "engagement": 0.54
@@ -122,7 +122,7 @@
    "date": "2026-11-19T04:08:57+00:00",
    "seconds": 160,
    "short": true,
-   "views": 1166,
+   "views": 1167,
    "likes": 16,
    "comments": 0,
    "engagement": 1.37
@@ -134,7 +134,7 @@
    "date": "2026-11-19T04:07:28+00:00",
    "seconds": 28,
    "short": true,
-   "views": 1720,
+   "views": 1721,
    "likes": 6,
    "comments": 0,
    "engagement": 0.35
@@ -146,7 +146,7 @@
    "date": "2026-11-19T04:07:06+00:00",
    "seconds": 50,
    "short": true,
-   "views": 6698,
+   "views": 6700,
    "likes": 59,
    "comments": 2,
    "engagement": 0.91
