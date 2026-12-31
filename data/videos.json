@@ -1,12 +1,24 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2026-12-31T10:39:51.665Z",
- "count": 217,
+ "updated": "2026-12-31T18:38:51.709Z",
+ "count": 218,
  "totals": {
-  "views": 529937,
-  "likes": 8375
+  "views": 530835,
+  "likes": 8389
  },
  "videos": [
+  {
+   "id": "O9aCsTdy_QE",
+   "title": "#كويت #اكسبلور",
+   "description": "",
+   "date": "2026-12-31T13:57:21+00:00",
+   "seconds": 0,
+   "short": true,
+   "views": 859,
+   "likes": 14,
+   "comments": 0,
+   "engagement": 1.63
+  },
   {
    "id": "UDCo_O7kNlQ",
    "title": "#كويت #اكسبلور #عروض #التغطيه",
@@ -14,7 +26,7 @@
    "date": "2026-12-29T21:55:47+00:00",
    "seconds": 0,
    "short": true,
-   "views": 1721,
+   "views": 1768,
    "likes": 4,
    "comments": 0,
    "engagement": 0.23
@@ -47,10 +59,10 @@
    "id": "1F7n1pIoRpI",
    "title": "#كويت #أوفر #اكسبلور #قصص",
    "description": "",
-   "date": "2026-12-23T22:46:41+00:00",
+   "date": "2026-12-23T14:46:41-08:00",
    "seconds": 76,
    "short": true,
-   "views": 2,
+   "views": null,
    "likes": 0,
    "comments": 0,
    "engagement": 0
@@ -59,10 +71,10 @@
    "id": "jWE0n9_gEAo",
    "title": "#كويت #مول #جابر_مول #aventuramall",
    "description": "",
-   "date": "2026-12-23T20:57:05+00:00",
+   "date": "2026-12-23T12:57:05-08:00",
    "seconds": 108,
    "short": true,
-   "views": 6,
+   "views": null,
    "likes": 0,
    "comments": 0,
    "engagement": 0
