@@ -1,10 +1,10 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2027-01-01T00:23:16.672Z",
+ "updated": "2027-01-01T08:07:47.956Z",
  "count": 218,
  "totals": {
-  "views": 531742,
-  "likes": 8395
+  "views": 531972,
+  "likes": 8396
  },
  "videos": [
   {
@@ -14,10 +14,10 @@
    "date": "2026-12-31T13:57:21+00:00",
    "seconds": 0,
    "short": true,
-   "views": 1756,
-   "likes": 20,
+   "views": 1984,
+   "likes": 21,
    "comments": 0,
-   "engagement": 1.14
+   "engagement": 1.06
   },
   {
    "id": "UDCo_O7kNlQ",
@@ -50,7 +50,7 @@
    "date": "2026-12-24T13:10:50+00:00",
    "seconds": 86,
    "short": true,
-   "views": 701,
+   "views": 703,
    "likes": 3,
    "comments": 0,
    "engagement": 0.43
