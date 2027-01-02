@@ -1,9 +1,9 @@
 {
  "channel": "https://www.youtube.com/@kassar_reviews",
- "updated": "2027-01-02T13:31:11.602Z",
+ "updated": "2027-01-02T19:22:18.352Z",
  "count": 218,
  "totals": {
-  "views": 532943,
+  "views": 531202,
   "likes": 8415
  },
  "videos": [
@@ -14,7 +14,7 @@
    "date": "2026-12-31T13:57:21+00:00",
    "seconds": 48,
    "short": true,
-   "views": 2955,
+   "views": 2972,
    "likes": 40,
    "comments": 0,
    "engagement": 1.35
@@ -23,13 +23,13 @@
    "id": "UDCo_O7kNlQ",
    "title": "#كويت #اكسبلور #عروض #التغطيه",
    "description": "",
-   "date": "2026-12-29T21:55:47+00:00",
-   "seconds": 0,
+   "date": "2026-12-29T13:55:47-08:00",
+   "seconds": 178,
    "short": true,
-   "views": 1764,
+   "views": null,
    "likes": 4,
    "comments": 0,
-   "engagement": 0.23
+   "engagement": 0
   },
   {
    "id": "OR3esJerxNc",
@@ -95,13 +95,13 @@
    "id": "J2nJeB_LalQ",
    "title": "#كويت #أوفر #اكسبلور #التغطيه",
    "description": "",
-   "date": "2026-12-23T12:49:38-08:00",
+   "date": "2026-12-23T20:49:38+00:00",
    "seconds": 62,
    "short": true,
-   "views": null,
+   "views": 2,
    "likes": 1,
    "comments": 0,
-   "engagement": 0
+   "engagement": 50
   },
   {
    "id": "lzKvxfIJeaM",
@@ -1274,10 +1274,10 @@
    "date": "2025-05-09T01:34:28-07:00",
    "seconds": 220,
    "short": false,
-   "views": 382,
+   "views": 386,
    "likes": 9,
    "comments": 2,
-   "engagement": 2.88
+   "engagement": 2.85
   },
   {
    "id": "dJYChDVhnJ8",
